@@ -217,6 +217,14 @@ a { color: var(--blue); }
 
 .subhead { font-size: 19px; margin: 36px 0 8px; }
 
+.comp-group { margin-bottom: 28px; }
+
+.comp-group .subhead { margin-top: 0; }
+
+.job .job-role { margin-top: 18px; }
+
+.job .job-head + .job-role { margin-top: 2px; }
+
 .muted { color: var(--muted); }
 
 /* Cards */
